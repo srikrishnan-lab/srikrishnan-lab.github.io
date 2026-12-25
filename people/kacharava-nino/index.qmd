@@ -5,7 +5,7 @@ first: Nino
 people_group: "gradstudent"
 email: "nk556@cornell.edu"
 education:
-  - M.S. Civil & Environmental Engineering | Cornell University | 2025 <br> B.S. Civil Engineering | Georgian Technical University | 2022
+  - M.S. Civil & Environmental Engineering | Cornell University | 2024 <br> B.S. Civil Engineering | San Diego State University Georgia/Georgian Technical University | 2022
 subtitle: "Ph.D. Student, Civil & Environmental Engineering"
 affiliation: Cornell University
 page-layout: full
